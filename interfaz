@@ -1,0 +1,16 @@
+secion: crear nuevas causas 
+campos de formulario 
+
+-titulo: para el nombre de la causa
+-descricion: explicar de que se trata la causa 
+-fecha: indicar cuando se creo la causa 
+-boton: "publicar causa" guarda y mostrar la causa en la plataforma 
+
+
+secion:lista de causas disponibles 
+ 
+ -titulo de la causa 
+ -descricion completa
+ -fecha publicada
+ -contador de apoyo:numero de cuantas personas han apoyado la causa 
+ -boton "apoyar" :al hacer clic, el usuario registra su apoyo y el contador subira dependiendo de cuantas personas allan apoyado 

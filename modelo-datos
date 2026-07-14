@@ -1,0 +1,22 @@
+Entidad: causa 
+
+campos principales:
+
+-id: 24322506
+-titulo: el camion de la basura no pasa hace una semana 
+-descricion : en esquina hay un monton de basura porque no pase el camion y  tampoco dan razon del porque 
+-fecha : 20/06/2026
+
+- proposito: dar a conocer la problematica y encontar solucion 
+
+
+entidad: apoyo 
+
+campos principales: 
+
+-id: 34874329
+- causa_id: 24322506
+- usuario: marcela lopez 
+- fecha:01/07/2026
+
+- proposito: se dio solucion a la problematica  
